@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220">
+  <defs>
+    <linearGradient id="headerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="50%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+  </defs>
+  <path d="M0,0 L1200,0 L1200,155 C980,215 760,120 540,175 C320,230 140,145 0,185 Z" fill="url(#headerGrad)"/>
+  <text x="600" y="88" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="40" font-weight="800" letter-spacing="0.5">
+    PermitFlow — MyVisit &amp; Almunasseq
+  </text>
+  <text x="600" y="130" text-anchor="middle" fill="#E0E7FF" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="500">
+    Administrative Appointments &amp; Crossing Permits Platform
+  </text>
+</svg>

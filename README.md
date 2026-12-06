@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,50:6366F1,100:10B981&height=200&section=header&text=PermitFlow%20%E2%80%94%20MyVisit%20%26%20Almunasseq&fontSize=36&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Administrative%20Appointments%20%26%20Crossing%20Permits%20Platform&descAlignY=58&descSize=17&descColor=E0E7FF"/>
+<img src="./docs/assets/header.svg" alt="PermitFlow — MyVisit &amp; Almunasseq" width="100%"/>
 
 <br/>
 
@@ -252,7 +252,7 @@ uv run pytest -v
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:10B981,50:6366F1,100:4F46E5&height=130&section=footer"/>
+<img src="./docs/assets/footer.svg" alt="PermitFlow Footer" width="100%"/>
 
 <sub>Built with ⚙️ precision automation and clean architecture.</sub>
 
